@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kamus-indonesia-jepang/static/css/main.e6c13ad2.css",
+    "main.js": "/kamus-indonesia-jepang/static/js/main.94b63316.js",
+    "static/js/453.cd0a9c4b.chunk.js": "/kamus-indonesia-jepang/static/js/453.cd0a9c4b.chunk.js",
+    "index.html": "/kamus-indonesia-jepang/index.html",
+    "main.e6c13ad2.css.map": "/kamus-indonesia-jepang/static/css/main.e6c13ad2.css.map",
+    "main.94b63316.js.map": "/kamus-indonesia-jepang/static/js/main.94b63316.js.map",
+    "453.cd0a9c4b.chunk.js.map": "/kamus-indonesia-jepang/static/js/453.cd0a9c4b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.94b63316.js"
+  ]
+}
